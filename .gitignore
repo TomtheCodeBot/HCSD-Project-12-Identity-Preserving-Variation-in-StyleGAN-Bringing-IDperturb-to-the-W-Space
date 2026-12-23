@@ -1,0 +1,16 @@
+# Synthetic dataset
+data/*
+!data/README.md
+
+# Model checkpoints
+*.pkl
+*.pth
+
+# Generated outputs
+outputs/
+
+# External repository
+stylegan2-ada-pytorch/
+
+# Jupyter
+.ipynb_checkpoints/
