@@ -1,0 +1,9 @@
+# Experiment A, full run on Colab (Tesla T4), 2026-12-08/09. Generation cell output, verbatim.
+baseline       100 identities generated in  1191s
+cmin0.9        100 identities generated in  1193s
+cmin0.7        100 identities generated in  1193s
+cmin0.55       100 identities generated in  1193s
+cmin0.4        100 identities generated in  1194s
+cmin0.4_safe   100 identities generated in  1194s
+noise          100 identities generated in  1193s
+# Embed-and-measure cell: 46 s. Sample files: 700 npz (7 conditions x 100 identities) in Drive MyDrive/hcsd_p12_idperturb_full/samples.

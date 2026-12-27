@@ -1,0 +1,1 @@
+{"tau_fmr1e3": 0.38746583461761475, "tau_fmr1e2": 0.2885805070400238, "n_impostor_pairs": 124750, "anchor_seeds_rejected": [], "cal_seeds_rejected": [], "anchor_pairs_above_tau": 7, "anchor_offset_norm_mean": 6.813111782073975, "eq6_lb_mean": 0.8459227085113525, "eq6_lb_min": 0.7922033667564392, "eq6_lb_max": 0.8938688039779663}
