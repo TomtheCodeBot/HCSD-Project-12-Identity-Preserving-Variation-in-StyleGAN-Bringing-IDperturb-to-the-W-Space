@@ -1,0 +1,6 @@
+{
+ "tau": 0.20828776061534882,
+ "fmr": 0.001,
+ "calibrated_on": "baseline impostor pairs",
+ "n_imp": 1980000
+}

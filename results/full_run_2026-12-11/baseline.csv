@@ -1,0 +1,2 @@
+method,c_min,n_img,det_fail,retention_share,cos_anchor,id_var,intra_lpips,lpips_anchor,rank1,margin,latent_disp,retention_lo,retention_hi,id_var_lo,id_var_hi,gen_cos,imp_cos,EER,FNMR_at_tau,FMR_at_tau,FDR,n_gen,n_imp
+baseline,1.0,1000,0.0,1.0,0.917857,0.081784,0.05068,0.051313,1.0,0.624931,0.0,1.0,1.0,0.078924,0.084663,0.918216,0.067175,0.0,0.0,0.000875,125.94011,4500,495000
